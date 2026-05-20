@@ -1,0 +1,9 @@
+site_name: My Docs
+watch:
+  - github.py
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [.]

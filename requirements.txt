@@ -1,0 +1,13 @@
+aiosqlite==0.22.1
+black==26.5.1
+httpx==0.28.1
+mike==2.2.0
+mkdocs-awesome-pages-plugin==2.10.1
+mkdocs-material==9.7.6
+mkdocs-mermaid2-plugin==1.2.3
+mkdocs-section-index==0.3.12
+mkdocstrings-python==2.0.3
+openapi-spec-validator==0.8.5
+pip==26.1.1
+SQLAlchemy==2.0.49
+typer==0.25.1
